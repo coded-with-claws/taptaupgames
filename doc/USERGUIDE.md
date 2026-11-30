@@ -16,11 +16,16 @@ When the game is powered up, it starts depending on button already pressed:
 - buttons: lights buttons whenever they are pressed (can be used to show conflicts).
 
 ### Taupitaupe
-Three buttons are flashing: one symmetrically on P1's and P2's sides, and another button on P1's side.
-For the symmetrical buttons: 
-Press only P1's button during 2 seconds for a solo game.
-Press both P1's and P2's buttons during 2 seconds for a versus game.
-For the last button: press it during 2 secondsA for a classic solo game.
+Four buttons are flashing: two buttons (blue and yellow) on P1's side, and two others on P2's side.
+
+For the blue buttons: 
+- Press only P1's blue button during 2 seconds for a solo game.
+- Press both P1's and P2's blue buttons during 2 seconds for a versus game.
+
+For yellow buttons:
+- press P1's during 2 seconds for a classic solo game.
+- press P2's during 2 seconds for a survival game.
+
 After a game, the choice is up again between solo, versus and classic solo.
 
 #### Solo mode
@@ -43,4 +48,9 @@ If you hit a wrong button at the same time as you hit the good button (with some
 In classic solo mode, you play with all the buttons.
 The game lasts 30 seconds and the moles appear and disappear with random delays.
 You have to hit as many moles as you can. If you hit a wrong button at the same time as you hit the good button, you don't get the point.
+
+#### Survival mode
+In survival mode, you play with all the buttons.
+The moles appear then disappear quicker and quicker.
+The game ends when you miss a mole.
 
